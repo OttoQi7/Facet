@@ -855,3 +855,19 @@
 "Original Watch pairing settings restored. Restart your iPhone if nanoregistryd still holds the previous compatibility table in memory." = "已還原原始手錶配對設定；如背景 nanoregistryd 仍快取舊相容表，重新啟動一次手機即可恢復。";
 "Existing paired Watch data is preserved. Reopen the Watch app after tapping Apply (restart your iPhone once if nanoregistryd already cached the compatibility table since boot). Note: major protocol mismatches across very distant watchOS generations may still limit some newer watch faces or sync features." = "不會影響已配對手錶的資料。點按「套用」後重開 Watch App 即可配對（若背景 nanoregistryd 自開機後已初始化過舊相容表，重新啟動一次手機即可）。註：跨越多代藍牙同步協定大改時，個別新錶面或同步特性仍可能受限。";
 "Pending changes — tap Apply to write" = "有未套用的修改，請點按「套用」寫入";
+
+/* Per-App Liquid Glass (experimental) */
+"Per-App Liquid Glass" = "按 App 液態玻璃";
+"Experimental: force glass on or off per app" = "實驗性：單個 App 強制開 / 關液態玻璃";
+"Experimental" = "實驗性功能";
+"Follow System" = "跟隨系統";
+"Force On" = "強制開";
+"Force Off" = "強制關";
+"Writes the Liquid Glass override keys into a single app's own preferences instead of globally. Whether UIKit/SwiftUI read the per-app domain for these keys is not yet verified on a real device — if nothing changes after reopening the app, use the global switches in Liquid Glass instead." = "把液態玻璃覆蓋鍵寫進單個 App 自己的偏好設定，而不是全域。UIKit/SwiftUI 是否讀取 per-app 域的這些鍵尚未經真機驗證——重開 App 後若無變化，請改用「液態玻璃定制」裡的全域開關。";
+"Restore all per-app overrides" = "一鍵恢復全部 per-app 覆蓋";
+"Remove per-app Liquid Glass overrides from every app?" = "移除所有 App 的 per-app 液態玻璃覆蓋？";
+"Container not found — open the app once, then refresh." = "未找到容器——先打開一次該 App，再重新整理。";
+"App container not found. Open the app once, then refresh." = "未找到 App 容器。先打開一次該 App，再重新整理。";
+"Written. Force-quit and reopen the app to see whether it takes effect." = "已寫入。劃掉重開該 App，看是否生效。";
+"All per-app Liquid Glass overrides restored. Force-quit and reopen affected apps." = "全部 per-app 液態玻璃覆蓋已恢復。劃掉重開受影響的 App。";
+"Loading apps…" = "正在載入 App 列表…";

@@ -66,6 +66,7 @@
 		B8EEBCC5B59155CAA2F743F6 /* StatusBarTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D28630E1D6DECD785C8F68 /* StatusBarTool.swift */; };
 		BAC798C3B1DCEBF18E65975D /* Hotd0gShim.m in Sources */ = {isa = PBXBuildFile; fileRef = 5C6EF8D3FCB244417293861E /* Hotd0gShim.m */; };
 		CC950A0B2397E4F66C586C81 /* LiquidGlassTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B32D3875D95E3ABC2200B7E /* LiquidGlassTool.swift */; };
+		AA10000000000000000000A1 /* PerAppLiquidGlassTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA10000000000000000000A2 /* PerAppLiquidGlassTool.swift */; };
 		DB659D508F2B9C117B4C8DB6 /* BadgeIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2C9C63BEF70B3C9C2B8B5B6 /* BadgeIntents.swift */; };
 		E1D9D02EF2A190569BAC94C5 /* CPBitmapTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC72837CFA4A9E26D103B3B0 /* CPBitmapTemplate.swift */; };
 		F00F56280E15C1FECDBABED6 /* FacetWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D5F85CFBBD495F765805E1BF /* FacetWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -106,6 +107,7 @@
 		1097748D7EC9B75715A7F8D0 /* ToneStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToneStore.swift; sourceTree = "<group>"; };
 		11A4351731107830CE5A1F05 /* IconThemeTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconThemeTool.swift; sourceTree = "<group>"; };
 		1B32D3875D95E3ABC2200B7E /* LiquidGlassTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidGlassTool.swift; sourceTree = "<group>"; };
+		AA10000000000000000000A2 /* PerAppLiquidGlassTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerAppLiquidGlassTool.swift; sourceTree = "<group>"; };
 		1BD7E05733642CF9D53C6AAC /* PlistStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlistStore.swift; sourceTree = "<group>"; };
 		1C9EA04BB9ED402D14A5280A /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		1E22F74BC6AD00DF4280A611 /* Hotd0g.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hotd0g.swift; sourceTree = "<group>"; };
@@ -281,6 +283,7 @@
 				11A4351731107830CE5A1F05 /* IconThemeTool.swift */,
 				FEC2057C991CB98B0D90EFBF /* LiquidGlass.swift */,
 				1B32D3875D95E3ABC2200B7E /* LiquidGlassTool.swift */,
+				AA10000000000000000000A2 /* PerAppLiquidGlassTool.swift */,
 				878A2226A45B91FAC22DD92C /* LockScreenTool.swift */,
 				B796EC12462A1529BB2971AB /* NeoSpringView.swift */,
 				C9D4428F6890FF02E2A89F88 /* RootView.swift */,
@@ -476,6 +479,7 @@
 				234E82122F036C6E0C183A08 /* KeypadThemeStore.swift in Sources */,
 				3916EE7BC71CA1BF364E1E81 /* LiquidGlass.swift in Sources */,
 				CC950A0B2397E4F66C586C81 /* LiquidGlassTool.swift in Sources */,
+				AA10000000000000000000A1 /* PerAppLiquidGlassTool.swift in Sources */,
 				1865215DB88DF84E1ECCAB41 /* LockScreenDesign.swift in Sources */,
 				8174D40A66B0ADE1519255FE /* LockScreenTool.swift in Sources */,
 				43345A762779060650005602 /* NeoSpringView.swift in Sources */,

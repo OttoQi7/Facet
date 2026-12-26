@@ -853,3 +853,19 @@
 "Original Watch pairing settings restored. Restart your iPhone if nanoregistryd still holds the previous compatibility table in memory." = "Original Watch pairing settings restored. Restart your iPhone if nanoregistryd still holds the previous compatibility table in memory.";
 "Existing paired Watch data is preserved. Reopen the Watch app after tapping Apply (restart your iPhone once if nanoregistryd already cached the compatibility table since boot). Note: major protocol mismatches across very distant watchOS generations may still limit some newer watch faces or sync features." = "Existing paired Watch data is preserved. Reopen the Watch app after tapping Apply (restart your iPhone once if nanoregistryd already cached the compatibility table since boot). Note: major protocol mismatches across very distant watchOS generations may still limit some newer watch faces or sync features.";
 "Pending changes — tap Apply to write" = "Pending changes — tap Apply to write";
+
+/* Per-App Liquid Glass (experimental) */
+"Per-App Liquid Glass" = "Per-App Liquid Glass";
+"Experimental: force glass on or off per app" = "Experimental: force glass on or off per app";
+"Experimental" = "Experimental";
+"Follow System" = "Follow System";
+"Force On" = "Force On";
+"Force Off" = "Force Off";
+"Writes the Liquid Glass override keys into a single app's own preferences instead of globally. Whether UIKit/SwiftUI read the per-app domain for these keys is not yet verified on a real device — if nothing changes after reopening the app, use the global switches in Liquid Glass instead." = "Writes the Liquid Glass override keys into a single app's own preferences instead of globally. Whether UIKit/SwiftUI read the per-app domain for these keys is not yet verified on a real device — if nothing changes after reopening the app, use the global switches in Liquid Glass instead.";
+"Restore all per-app overrides" = "Restore all per-app overrides";
+"Remove per-app Liquid Glass overrides from every app?" = "Remove per-app Liquid Glass overrides from every app?";
+"Container not found — open the app once, then refresh." = "Container not found — open the app once, then refresh.";
+"App container not found. Open the app once, then refresh." = "App container not found. Open the app once, then refresh.";
+"Written. Force-quit and reopen the app to see whether it takes effect." = "Written. Force-quit and reopen the app to see whether it takes effect.";
+"All per-app Liquid Glass overrides restored. Force-quit and reopen affected apps." = "All per-app Liquid Glass overrides restored. Force-quit and reopen affected apps.";
+"Loading apps…" = "Loading apps…";
